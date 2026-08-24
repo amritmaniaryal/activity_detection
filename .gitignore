@@ -1,0 +1,13 @@
+# Dataset is ~613 MB and exceeds GitHub limits — keep it out of the repo
+DataSet2/
+
+# OS / editor noise
+.DS_Store
+
+# Generated artifacts
+ann_tuning/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
