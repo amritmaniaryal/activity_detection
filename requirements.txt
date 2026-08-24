@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
+pdfplumber
+xgboost
+tensorflow
+keras-tuner
+jupyter
+ipykernel
+
+# Optional: GPU acceleration for TensorFlow on Apple Silicon (M-series).
+# Uncomment if you want Metal GPU support for the ANN section. Note that it
+# can lag behind the latest tensorflow release and occasionally conflicts.
+# tensorflow-metal
