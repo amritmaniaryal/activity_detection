@@ -5,8 +5,9 @@ magnetometer, barometric pressure) recorded by 15 users (Users 13–27) performi
 activities. Sensor streams are segmented into sliding windows, summarised with statistical
 features, and classified with classical ML models and a small neural network.
 
-Originally developed as two-phase Google Colab project (MSCS 1st semester); this repo now
-contains a single **locally runnable** end-to-end pipeline.
+Originally developed as a two-phase Google Colab project (MSCS 1st semester); this repo now
+contains a single **locally runnable** pipeline plus an improved-scoring experiment track.
+The two original Colab notebooks are preserved in git history (commit `555e3c8`).
 
 ## Contents
 
@@ -15,8 +16,6 @@ contains a single **locally runnable** end-to-end pipeline.
 | `activity_detection_e2e.ipynb` | Combined end-to-end pipeline: data loading → PDF label extraction → EDA → windowed feature extraction (cached) → model training/evaluation |
 | `activity_detection_improved.ipynb` | Improved-scoring experiments: corrected/richer features v2, pipeline-wrapped classical suite, stacking ensemble, 1D-CNN on raw windows |
 | `har_common.py` | Shared library used by the improved notebook: loading, PDF labels, windowing, feature extraction v2, raw tensors |
-| `aryala6_ML_project.ipynb` | Original Phase 1 Colab notebook (reference only) |
-| `aryala6_ML_project_final.ipynb` | Original Phase 2 Colab notebook (reference only) |
 | `requirements.txt` | Python dependencies for the local environment |
 
 The dataset itself (`DataSet2/`, ~613 MB) is **not** tracked in git — raw sensor CSVs per
